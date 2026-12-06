@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Employee Attendance Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="bga-05" aria-label="Animated topographic contour line background">
+  <!-- Animated SVG Contour Filter -->
+  <svg class="bga-05__defs" aria-hidden="true" focusable="false">
+    <filter id="bga-05-warp" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.009" numOctaves="3" seed="4" result="bga-05-n">
+        <animate attributeName="seed" values="4;26;4" dur="38s" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="bga-05-n" scale="180" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </svg>
+
+  <!-- Background Terrain Layers -->
+  <div class="bga-05__terrain" aria-hidden="true"></div>
+  <div class="bga-05__ridge" aria-hidden="true"></div>
+
+  <!-- Login Box Stage -->
+  <div class="bga-05__stage">
+    <div class="login-box glass-panel">
+        <div class="bga-05__ticks" aria-hidden="true"><span></span><span></span><span></span></div>
+        
+        <h2>System Login</h2>
+        <p class="subtitle">Employee Attendance Management System</p>
+
+        <form action="login.php" method="POST">
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Enter Username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter Password" required>
+            </div>
+
+            <button type="submit" name="login_btn" class="btn btn-primary" style="width: 100%;">Login</button>
+        </form>
+
+        <div class="default-login-info">
+            Default Login: <b>admin</b> / <b>admin123</b>
+        </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
